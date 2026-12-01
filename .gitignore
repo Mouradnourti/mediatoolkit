@@ -1,0 +1,9 @@
+# Personal settings and download history (created on first run)
+config.json
+# Downloaded media and local ffmpeg binaries
+downloads/
+ffmpeg/
+*.exe
+__pycache__/
+*.pyc
+.venv/
